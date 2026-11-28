@@ -178,4 +178,4 @@ CalmLinks is available under the [MIT License](LICENSE).
 
 ## Credits
 
-Designed and maintained by [awekhstudio](https://github.com/awekhstudio).
+Designed and maintained by [@awekhstudio](https://ast.web.id).
